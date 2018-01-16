@@ -1,0 +1,39 @@
+Welcome to the GSBSS wiki!
+
+Data
+This pipeline accepts list of subjects with T1 anatomical NIFTI file, central surface file, list of label files to apply volume registration, list of co-registered multi modal volume images and list of vertex based text properties to generate GSBSS based mapping files. 
+
+***
+
+File structure:
+* INPUTS
+     - subjlist.txt
+     - avgT1_Dartel_IXI550_MNI152.nii – target MNI template
+     - centralSurf_antsDeform.gii – target surface
+     - subj1/
+     - subj2/
+     - subjn/
+
+Each subject folder should have following files (Eg: for subj1)
+* subj1
+    - T1.nii.gz
+    - insurface_0/ target_image_GMimg_centralSurf.asc
+    - label_files_0/
+        --> label_1.nii.gz, ... label_i.nii.gz
+    - volimages/
+        --> mod1_1.nii.gz, ... mod2_j.nii.gz
+    - txt_files_0/
+        --> prop_1.txt, prop_k.txt
+
+Dependencies:
+* MaCRUISE pipeline to generate central surface and surface based properties (Eg: cortical thickness)
+
+
+Following is the directory structure seen in OUTPUTS folder (Eg: subj1)
+* OUTPUTS
+     - subj1
+         - regdir/ 
+         - surfregdir/mappings.mat	
+         - outdir/
+               --> subj1_deformedMetrics.vtk
+         - MAP_ALL/ 
