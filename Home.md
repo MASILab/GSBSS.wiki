@@ -1,6 +1,6 @@
 Welcome to the GSBSS wiki!
 
-Data
+Data: 
 This pipeline accepts list of subjects with T1 anatomical NIFTI file, central surface file, list of label files to apply volume registration, list of co-registered multi modal volume images and list of vertex based text properties to generate GSBSS based mapping files. 
 
 ***
@@ -37,3 +37,14 @@ Following is the directory structure seen in OUTPUTS folder (Eg: subj1)
          - outdir/
                --> subj1_deformedMetrics.vtk
          - MAP_ALL/ 
+
+***
+
+Prerequisite MaCRUISE surface 
+
+# Full command to run macruise from command line
+sudo docker run --rm -v /yourfolder/INPUTS/:/INPUTS/ -v /yourfolder/OUTPUTS/:/OUTPUTS/ vuiiscci/vuiiscci:MaCRUISE_v3_1_0 xvfb-run -a --server-args="-screen 0 1920x1200x24 -ac +extension GLX" /extra/MaCRUISE_v3_1_0
+
+The INPUTS directory should have the following:
+
+orig_target_seg.nii.gz  T1.nii.gz
