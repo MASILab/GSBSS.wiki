@@ -1,7 +1,12 @@
 Welcome to the GSBSS wiki!
 
 Data: 
-This pipeline accepts list of subjects with T1 anatomical NIFTI file, central surface file, list of label files to apply volume registration, list of co-registered multi modal volume images and list of vertex based text properties to generate GSBSS based mapping files. 
+This pipeline accepts list of subjects with 
+   - T1 anatomical NIFTI file, 
+   - central surface file, 
+   - list of label files to apply volume registration, 
+   - list of "**co-registered**" multi modal volume images and 
+   - list of vertex based text properties to generate GSBSS based mapping files. 
 
 ***
 
