@@ -42,7 +42,7 @@ Following is the directory structure seen in OUTPUTS folder (Eg: subj1)
 
 Prerequisite MaCRUISE surface 
 
-# Full command to run macruise from command line
+### Full command to run macruise from command line
 sudo docker run --rm -v /yourfolder/INPUTS/:/INPUTS/ -v /yourfolder/OUTPUTS/:/OUTPUTS/ vuiiscci/vuiiscci:MaCRUISE_v3_1_0 xvfb-run -a --server-args="-screen 0 1920x1200x24 -ac +extension GLX" /extra/MaCRUISE_v3_1_0
 
 The INPUTS directory should have the following:
