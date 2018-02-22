@@ -53,3 +53,12 @@ sudo docker run --rm -v /yourfolder/INPUTS/:/INPUTS/ -v /yourfolder/OUTPUTS/:/OU
 The INPUTS directory should have the following:
 
 orig_target_seg.nii.gz  T1.nii.gz
+
+Prerequisite Multi Atlas pipeline 
+
+### Full command to run MultiAtlas from command line
+sudo docker run --rm -v $(pwd)/INPUTS/:/INPUTS/ -v $(pwd)/OUTPUTS/:/OUTPUTS/ vuiiscci/vuiiscci:Multi_Atlas_v2_1_0 xvfb-run -a --server-args="-screen 0 1920x1200x24 -ac +extension GLX" /extra/Multi_Atlas_v2_1_0
+
+The INPUTS directory should have the following:
+
+T1.nii.gz
