@@ -1,5 +1,9 @@
 Welcome to the GSBSS wiki!
 
+####Prerequisite MaCRUISE and MultiAtlas pipeline
+ Instructions at the bottom of the page
+
+ 
 Data: 
 This pipeline accepts list of subjects with 
    - T1 anatomical NIFTI file, 
