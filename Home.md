@@ -1,6 +1,6 @@
 Welcome to the GSBSS wiki!
 
-####Prerequisite MaCRUISE and MultiAtlas pipeline
+ **Prerequisite MaCRUISE and MultiAtlas pipeline**
  Instructions at the bottom of the page
 
  
