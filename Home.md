@@ -1,7 +1,5 @@
 Welcome to the GSBSS wiki!
 
- **Prerequisite MaCRUISE and MultiAtlas pipeline**
- Instructions at the bottom of the page
 
  
 Data: 
@@ -11,6 +9,9 @@ This pipeline accepts list of subjects with
    - list of label files to apply volume registration, 
    - list of "**co-registered**" multi modal volume images and 
    - list of vertex based text properties to generate GSBSS based mapping files. 
+
+**Prerequisite MaCRUISE and MultiAtlas pipeline**
+ Instructions at the bottom of the page
 
 ***
 
