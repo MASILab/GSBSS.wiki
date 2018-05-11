@@ -1,5 +1,5 @@
 Welcome to the GSBSS wiki!
-![](/Users/Haarika.K/Pictures/GSBSSFlowchart.png)
+![](https://github.com/MASILab/GSBSS/blob/master/GSBSSFlowchart.png)
 
  
 Data: 
