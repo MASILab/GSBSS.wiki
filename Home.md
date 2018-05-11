@@ -1,5 +1,5 @@
 Welcome to the GSBSS wiki!
-
+![](/Users/Haarika.K/Pictures/GSBSSFlowchart.png)
 
  
 Data: 
