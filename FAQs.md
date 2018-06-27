@@ -1,0 +1,2 @@
+* **Problem** : Docker is getting killed when processing the surface registration on MAC machine
+**Solution** : It could be issue allocated with docker container which can be checked using "docker-info". It can be increased by going to "Docker -> Preferences -> Advanced"
