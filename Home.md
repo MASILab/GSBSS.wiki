@@ -18,7 +18,7 @@ This pipeline accepts list of subjects with
 File structure:
 * INPUTS
      - subjlist.txt
-     - avgT1_Dartel_IXI550_MNI152.nii – target MNI template
+     - TPM_template.nii – target MNI template
      - centralSurf_antsDeform.gii – target surface
      - subj1/
      - subj2/
